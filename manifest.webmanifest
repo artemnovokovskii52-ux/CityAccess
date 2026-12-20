@@ -1,0 +1,13 @@
+{
+  "name": "CityAccess — Город без границ",
+  "short_name": "CityAccess",
+  "description": "Карта доступности и пользовательские отметки для Гомеля",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#808000",
+  "background_color": "#f7f7f1",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
